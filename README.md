@@ -1,3 +1,3 @@
-git add .
-git commit -m "Обновление проекта"
+git add .gitignore
+git commit -m "Add gitignore"
 git push
