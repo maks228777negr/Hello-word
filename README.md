@@ -1,4 +1,4 @@
-git clone https://github.com/LinaminJK/RABOTA6.git
+git clone https://github.com/maks228777negr/Hello-word.git
 cd shared-repo
 git switch -c branch-участник1
 git add .
