@@ -1,5 +1,4 @@
 # Hello-word
-# Hello-word
 #include <iostream>
 
 int main() {
